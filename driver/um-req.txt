@@ -1,0 +1,10 @@
+user mode properties
+--------------------
+
+output dir: $(SolutionDir)build\
+output dir: $(SolutionDir)artifacts\
+
+C++ ISO standard: 20
+char set: multibyte
+UAC execution level: run as administrator
+C/C++ -> code generation -> runtime library -> multi-threaded debug
